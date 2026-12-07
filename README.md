@@ -58,3 +58,7 @@ Abra [http://localhost:3000](http://localhost:3000).
 ## Agentes Cursor
 
 Veja [AGENTS.md](./AGENTS.md) e `.cursor/skills/` para skills de player-lens, arcade-visual, progress-rituals e companion-voice.
+
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
